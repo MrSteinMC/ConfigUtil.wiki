@@ -6,6 +6,6 @@ Creating:
 
 Getting and saving:
 
-`config.get().set("foo", "bar");
-config.save();`
+`config.get().set("foo", "bar");`
+`config.save();`
     
